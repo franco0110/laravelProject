@@ -53,7 +53,7 @@
         "laravel-echo": "^2.6.5",
         "oxc-transform-react": "^0.156.0",
         "pusher-js": "^8.6.0",
-        "vite-plus": "1.8.0"
+        "vite-plus": "1.11.1"
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.1",
